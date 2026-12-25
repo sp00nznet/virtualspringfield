@@ -72,7 +72,7 @@ tool ships; its output never does.
 ## Getting Started
 
 You need **your own copy of Virtual Springfield**: the CD, a BIN/CUE or ISO
-of it, or a zip holding either (the archive.org-style zip with the BIN/CUE
+of it, or a zip holding either (a zip with the BIN/CUE
 inside works as it is). Nothing is downloaded for you.
 
 ### Quick start

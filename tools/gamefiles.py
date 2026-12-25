@@ -114,7 +114,7 @@ def from_zip(z, label):
         for n in take:
             write(n[len(pre):], z.read(n))
         return True
-    # archive.org keeps the disc as a BIN/CUE or ISO inside the zip. A disc
+    # Or the zip holds the disc as a BIN/CUE or ISO. A disc
     # image needs seeking, so it is unpacked to a temporary folder first.
     images = [n for n in names if n.lower().endswith(('.bin', '.iso', '.img'))]
     for n in sorted(images, key=lambda n: -z.getinfo(n).file_size):
